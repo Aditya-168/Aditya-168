@@ -1,29 +1,37 @@
-# Hi there, I'm Aditya Ullas 👋
+<div align="center">
 
-**Computer Science and Engineering Undergraduate | SRM Institute of Science and Technology**
+<img src="./assets/profile-banner.svg" alt="Aditya Ullas — Explore. Build. Learn." width="960" />
 
-I'm interested in artificial intelligence, cloud computing, DevOps and software development. I enjoy exploring new technologies, building practical projects and improving my understanding of how software systems work.
+**Computer Science & Engineering undergraduate · SRM Institute of Science and Technology**
 
-## Technical interests & tools
+</div>
 
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, Java, SQL, JavaScript |
-| Web development | HTML, CSS, Node.js, Express, FastAPI |
-| AI & machine learning | PyTorch, scikit-learn, OpenCV |
-| Cloud & DevOps | AWS, Google Cloud, Docker, Jenkins, Kubernetes, Git |
-| Databases | MySQL |
+## A little about me
 
-## Featured projects
+I enjoy exploring how intelligent models, software applications and cloud infrastructure work together. My projects span machine learning research, application development and deployment automation.
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Brain Tumor Detection and Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification) | Research prototype for four-class MRI classification using EfficientNet-B0, ResNet-50, stacking and Grad-CAM++ explanations. | Python, PyTorch, FastAPI |
-| [CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe) | Collaborative cafe ordering application demonstrating automated build, testing and container deployment. | AWS EC2, Jenkins, Docker, Node.js |
-| [University Management System](https://github.com/Aditya-168/Univeristy_Management_System) | Java desktop application for managing academic and administrative records with a relational database. | Java Swing, MySQL, Maven |
-| [CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP) | Image compression and optimization application with Google Cloud deployment configuration and storage integration. | Python, Cloud Run, Cloud Storage |
+**My approach:** understand the problem, build a practical solution, and keep learning from the results.
 
-## Currently exploring
+## Four projects. Four perspectives.
+
+| Project | What I'm exploring |
+| :--- | :--- |
+| **01 · [Brain Tumor Detection and Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification)** | MRI classification with EfficientNet-B0, ResNet-50, stacking and Grad-CAM++ explainability. A research prototype, not a clinical tool. |
+| **02 · [CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe)** | A collaborative café ordering application with automated testing and container deployment using AWS EC2, Jenkins and Docker. |
+| **03 · [University Management System](https://github.com/Aditya-168/Univeristy_Management_System)** | A Java Swing and MySQL application for managing academic and administrative records. |
+| **04 · [CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP)** | Image compression and optimization with Cloud Run deployment configuration and Cloud Storage integration. |
+
+## My technical toolkit
+
+| Area | Technologies I've worked with or explored |
+| :--- | :--- |
+| Languages | `Python` · `Java` · `SQL` · `JavaScript` |
+| Web & APIs | `HTML` · `CSS` · `Node.js` · `Express` · `FastAPI` |
+| AI & ML | `PyTorch` · `scikit-learn` · `OpenCV` |
+| Cloud & DevOps | `AWS` · `Google Cloud` · `Docker` · `Jenkins` · `Kubernetes` |
+| Data & version control | `MySQL` · `Git` · `GitHub` |
+
+## Learning in progress
 
 - Applied machine learning and explainable AI
 - Cloud architecture and deployment automation
@@ -31,4 +39,10 @@ I'm interested in artificial intelligence, cloud computing, DevOps and software 
 
 ---
 
-Thanks for visiting my profile!
+<div align="center">
+
+**Curiosity → Experimentation → Understanding**
+
+Thanks for stopping by.
+
+</div>
