@@ -1,42 +1,42 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Aditya Ullas — machine learning, software and cloud systems" src="./assets/hero-light.svg" width="960">
+</picture>
 
-<img src="./assets/profile-banner.svg" alt="Aditya Ullas — building across intelligence, software and cloud infrastructure" width="960" />
-
-</div>
+I explore the intersection of **machine learning, software development and cloud infrastructure** — from understanding a problem to building a solution and figuring out how it can be delivered.
 
 ## Selected work
 
-<p align="center">
-  <a href="https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification"><img src="./assets/project-brain.svg" width="48%" alt="Brain Tumor Detection and Classification — deep learning, stacking and explainable AI research prototype" /></a>
-  <a href="https://github.com/Aditya-168/CloudBite-Cafe"><img src="./assets/project-cloudbite.svg" width="48%" alt="CloudBite Cafe — collaborative cafe application and CI/CD automation" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Aditya-168/Univeristy_Management_System"><img src="./assets/project-university.svg" width="48%" alt="University Management System — Java Swing desktop application and MySQL database" /></a>
-  <a href="https://github.com/Aditya-168/CloudSnap-GCP"><img src="./assets/project-cloudsnap.svg" width="48%" alt="CloudSnap GCP — image optimization and cloud integration" /></a>
-</p>
+<sub>PROJECT INDEX / 01—04</sub>
 
-## Beyond the repositories
+| | Project | Focus |
+| :--- | :--- | :--- |
+| **01** | **[Brain Tumor Detection & Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification)** | MRI classification using a stacking ensemble and Grad-CAM++ explanations. |
+| **02** | **[CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe)** | Collaborative café ordering application with automated CI/CD and container deployment. |
+| **03** | **[University Management System](https://github.com/Aditya-168/Univeristy_Management_System)** | Java Swing desktop application for managing academic and administrative records. |
+| **04** | **[CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP)** | Image optimization application with Cloud Run configuration and Cloud Storage integration. |
 
-I explore how machine learning, applications and cloud infrastructure come together to solve practical problems. I enjoy understanding the systems behind the software, experimenting with different approaches and improving what I build.
+## Technical toolkit
 
-## My toolkit
+<sub>LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</sub>
 
 **Languages**  
-`Python` · `Java` · `SQL` · `JavaScript`
+`Python` `Java` `SQL` `JavaScript`
 
-**Intelligence & data**  
-`PyTorch` · `scikit-learn` · `OpenCV` · `MySQL`
+**Machine learning & data**  
+`PyTorch` `scikit-learn` `OpenCV` `MySQL`
+
+**Software & APIs**  
+`FastAPI` `Node.js` `Express` `HTML` `CSS`
 
 **Cloud & delivery**  
-`AWS` · `Google Cloud` · `Docker` · `Jenkins` · `Kubernetes` · `Git`
+`AWS` `Google Cloud` `Docker` `Jenkins` `Kubernetes` `Git`
 
-**Applications & APIs**  
-`FastAPI` · `Node.js` · `Express` · `HTML` · `CSS`
+## Approach
+
+Understand the system. Build the essentials. Refine through experimentation.
 
 ---
 
-<div align="center">
-
-<sub>BUILD WITH PURPOSE · LEARN BY DOING · KEEP IMPROVING</sub>
-
-</div>
+<sub>ALWAYS A WORK IN PROGRESS.</sub>
