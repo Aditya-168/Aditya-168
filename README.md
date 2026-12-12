@@ -1,48 +1,42 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Aditya Ullas — Explore. Build. Learn." width="960" />
-
-**Computer Science & Engineering undergraduate · SRM Institute of Science and Technology**
+<img src="./assets/profile-banner.svg" alt="Aditya Ullas — building across intelligence, software and cloud infrastructure" width="960" />
 
 </div>
 
-## A little about me
+## Selected work
 
-I enjoy exploring how intelligent models, software applications and cloud infrastructure work together. My projects span machine learning research, application development and deployment automation.
+<p align="center">
+  <a href="https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification"><img src="./assets/project-brain.svg" width="48%" alt="Brain Tumor Detection and Classification — deep learning, stacking and explainable AI research prototype" /></a>
+  <a href="https://github.com/Aditya-168/CloudBite-Cafe"><img src="./assets/project-cloudbite.svg" width="48%" alt="CloudBite Cafe — collaborative cafe application and CI/CD automation" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Aditya-168/Univeristy_Management_System"><img src="./assets/project-university.svg" width="48%" alt="University Management System — Java Swing desktop application and MySQL database" /></a>
+  <a href="https://github.com/Aditya-168/CloudSnap-GCP"><img src="./assets/project-cloudsnap.svg" width="48%" alt="CloudSnap GCP — image optimization and cloud integration" /></a>
+</p>
 
-**My approach:** understand the problem, build a practical solution, and keep learning from the results.
+## Beyond the repositories
 
-## Four projects. Four perspectives.
+I explore how machine learning, applications and cloud infrastructure come together to solve practical problems. I enjoy understanding the systems behind the software, experimenting with different approaches and improving what I build.
 
-| Project | What I'm exploring |
-| :--- | :--- |
-| **01 · [Brain Tumor Detection and Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification)** | MRI classification with EfficientNet-B0, ResNet-50, stacking and Grad-CAM++ explainability. A research prototype, not a clinical tool. |
-| **02 · [CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe)** | A collaborative café ordering application with automated testing and container deployment using AWS EC2, Jenkins and Docker. |
-| **03 · [University Management System](https://github.com/Aditya-168/Univeristy_Management_System)** | A Java Swing and MySQL application for managing academic and administrative records. |
-| **04 · [CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP)** | Image compression and optimization with Cloud Run deployment configuration and Cloud Storage integration. |
+## My toolkit
 
-## My technical toolkit
+**Languages**  
+`Python` · `Java` · `SQL` · `JavaScript`
 
-| Area | Technologies I've worked with or explored |
-| :--- | :--- |
-| Languages | `Python` · `Java` · `SQL` · `JavaScript` |
-| Web & APIs | `HTML` · `CSS` · `Node.js` · `Express` · `FastAPI` |
-| AI & ML | `PyTorch` · `scikit-learn` · `OpenCV` |
-| Cloud & DevOps | `AWS` · `Google Cloud` · `Docker` · `Jenkins` · `Kubernetes` |
-| Data & version control | `MySQL` · `Git` · `GitHub` |
+**Intelligence & data**  
+`PyTorch` · `scikit-learn` · `OpenCV` · `MySQL`
 
-## Learning in progress
+**Cloud & delivery**  
+`AWS` · `Google Cloud` · `Docker` · `Jenkins` · `Kubernetes` · `Git`
 
-- Applied machine learning and explainable AI
-- Cloud architecture and deployment automation
-- Software engineering and problem solving
+**Applications & APIs**  
+`FastAPI` · `Node.js` · `Express` · `HTML` · `CSS`
 
 ---
 
 <div align="center">
 
-**Curiosity → Experimentation → Understanding**
-
-Thanks for stopping by.
+<sub>BUILD WITH PURPOSE · LEARN BY DOING · KEEP IMPROVING</sub>
 
 </div>
