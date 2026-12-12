@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="58" viewBox="0 0 650 58" role="img" aria-labelledby="title">
+<title id="title">Machine learning, software development, and cloud engineering</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:600;fill:#24292f}
+.track{stroke:#d0d7de}.active{fill:#0969da}
+.marker{animation:slide 9s ease-in-out infinite}
+@keyframes slide{0%,25%,100%{transform:translateX(0)}33%,58%{transform:translateX(211px)}66%,91%{transform:translateX(422px)}}
+@media(prefers-color-scheme:dark){text{fill:#e6edf3}.track{stroke:#30363d}.active{fill:#58a6ff}}
+@media(prefers-reduced-motion:reduce){.marker{animation:none}}
+</style>
+<g text-anchor="middle"><text x="114" y="23">Machine Learning</text><text x="325" y="23">Software Development</text><text x="536" y="23">Cloud Engineering</text></g>
+<path class="track" d="M32 39H618" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+<rect class="active marker" x="53" y="37" width="122" height="4" rx="2"/>
+</svg>
