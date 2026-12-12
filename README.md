@@ -1,42 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Aditya Ullas — machine learning, software and cloud systems" src="./assets/hero-light.svg" width="960">
-</picture>
+<h1 align="center">Hi, I'm Aditya Ullas.</h1>
 
-I explore the intersection of **machine learning, software development and cloud infrastructure** — from understanding a problem to building a solution and figuring out how it can be delivered.
+<p align="center">
+  <img src="./assets/focus-strip.svg" alt="Machine learning · Software development · Cloud engineering" width="650" />
+</p>
 
-## Selected work
-
-<sub>PROJECT INDEX / 01—04</sub>
-
-| | Project | Focus |
-| :--- | :--- | :--- |
-| **01** | **[Brain Tumor Detection & Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification)** | MRI classification using a stacking ensemble and Grad-CAM++ explanations. |
-| **02** | **[CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe)** | Collaborative café ordering application with automated CI/CD and container deployment. |
-| **03** | **[University Management System](https://github.com/Aditya-168/Univeristy_Management_System)** | Java Swing desktop application for managing academic and administrative records. |
-| **04** | **[CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP)** | Image optimization application with Cloud Run configuration and Cloud Storage integration. |
-
-## Technical toolkit
-
-<sub>LANGUAGES · FRAMEWORKS · INFRASTRUCTURE</sub>
-
-**Languages**  
-`Python` `Java` `SQL` `JavaScript`
-
-**Machine learning & data**  
-`PyTorch` `scikit-learn` `OpenCV` `MySQL`
-
-**Software & APIs**  
-`FastAPI` `Node.js` `Express` `HTML` `CSS`
-
-**Cloud & delivery**  
-`AWS` `Google Cloud` `Docker` `Jenkins` `Kubernetes` `Git`
-
-## Approach
-
-Understand the system. Build the essentials. Refine through experimentation.
+<p align="center">
+  I build applications, experiment with machine learning, and explore how software moves from code to deployment.
+</p>
 
 ---
 
-<sub>ALWAYS A WORK IN PROGRESS.</sub>
+### Technologies I work with
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,pytorch,sklearn,opencv,fastapi,nodejs,aws,gcp,docker,jenkins,kubernetes,git&amp;perline=9&amp;theme=dark">
+    <img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,pytorch,sklearn,opencv,fastapi,nodejs,aws,gcp,docker,jenkins,kubernetes,git&amp;perline=9&amp;theme=light" alt="Python, Java, JavaScript, HTML, CSS, MySQL, PyTorch, scikit-learn, OpenCV, FastAPI, Node.js, AWS, Google Cloud, Docker, Jenkins, Kubernetes, Git" />
+  </picture>
+</p>
+
+### What I've built
+
+**[Brain Tumor Detection & Classification](https://github.com/Aditya-168/Brain-Tumor-Detection-and-Classification)**  
+MRI classification research prototype with deep learning ensembles and explainable AI.  
+`PyTorch` · `EfficientNet` · `ResNet` · `Grad-CAM++`
+
+**[CloudBite Cafe](https://github.com/Aditya-168/CloudBite-Cafe)**  
+Collaborative café ordering application with CI/CD and container deployment.  
+`AWS EC2` · `Jenkins` · `Docker` · `Node.js`
+
+**[University Management System](https://github.com/Aditya-168/Univeristy_Management_System)**  
+Desktop software for managing academic and administrative records.  
+`Java Swing` · `MySQL` · `Maven`
+
+**[CloudSnap GCP](https://github.com/Aditya-168/CloudSnap-GCP)**  
+Image optimization application with cloud storage integration and deployment configuration.  
+`Python` · `Cloud Run` · `Cloud Storage`
+
+---
+
+<p align="center">
+  <a href="https://github.com/Aditya-168?tab=repositories">Explore repositories</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Aditya-168?tab=overview">GitHub activity</a>
+</p>
